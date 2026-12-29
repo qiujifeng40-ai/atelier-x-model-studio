@@ -1,0 +1,10 @@
+node_modules/
+dist/
+verify-shots/
+*.tar.gz
+*.tsbuildinfo
+*.log
+
+.env
+.env.*
+!.env.example
